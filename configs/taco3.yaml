@@ -1,0 +1,8 @@
+path: C:/projets/pollution-plages/data/processed/taco_yolo
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: bouteille
+  1: sac_film
+  2: autre_plastique
