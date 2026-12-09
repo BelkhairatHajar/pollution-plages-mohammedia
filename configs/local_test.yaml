@@ -1,0 +1,8 @@
+path: C:/projets/pollution-plages/data/processed/local
+train: images/finetune
+val: images/test
+test: images/test
+names:
+  0: bouteille
+  1: sac_film
+  2: autre_plastique

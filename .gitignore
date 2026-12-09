@@ -6,3 +6,5 @@ data/processed/taco_yolo/
 runs/
 *.zip
 *.rar
+data/processed/local/images/
+data/processed/local/labels/
