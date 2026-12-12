@@ -1,0 +1,7 @@
+modèle,jeu,P,R,mAP50,mAP50-95
+A,test_local v2,0.316,0.336,0.305,0.142
+A,test_local v2 (1 classe),0.385,0.569,0.433,0.193
+B,test_local v2,0.339,0.365,0.285,0.103
+B,test_local v2 (1 classe),0.421,0.534,0.381,0.134
+C,test_local v2,0.325,0.326,0.323,0.099
+C,test_local v2 (1 classe),0.445,0.431,0.37,0.089
