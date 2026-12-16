@@ -7,7 +7,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[1]
 PHOTOS = RACINE / "data/processed/local/toutes"
-LABELS = RACINE / "data/processed/local/export_labels"
+LABELS = RACINE / "data/processed/local/annotations_v2"
 NOMS = ["bouteille", "sac_film", "autre_plastique"]
 
 par_classe, erreurs, sans_fichier, vides = Counter(), [], [], []

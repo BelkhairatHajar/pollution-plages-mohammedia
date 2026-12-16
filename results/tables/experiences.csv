@@ -1,0 +1,6 @@
+experience,depart,donnees_entrainement,annotations_locales,epoques,images_entrainement,mAP50_local_v1,mAP50_local_v2,mAP50_local_v2_1classe,mAP50-95_local_v2,mAP50_test_taco,mAP50_test_bepli
+A,yolo11s.pt (COCO),TACO,aucune,60,1050,0.036,0.305,0.433,0.142,0.355,0.048
+B,best A,TACO + photos locales x5,v1,30,1175,0.109,0.285,0.381,0.103,0.255,0.047
+C,best A,TACO + BePLi + photos locales x5,v1,40,3409,0.172,0.323,0.370,0.099,0.372,0.245
+D,best C,TACO + BePLi + photos locales x5,v2,prévue,3409,,,,,,
+E (final),best C,TACO + BePLi + photos locales x5 + PlasticWaste-BD (2000),v2,50,5409,,0.403,0.532,0.188,,

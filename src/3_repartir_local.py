@@ -52,7 +52,7 @@ def main(dossier_labels, repeter):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--labels", default="data/processed/local/export_labels")
+    p.add_argument("--labels", default="data/processed/local/annotations_v2")
     p.add_argument("--repeter", type=int, default=5)
     a = p.parse_args()
     main(a.labels, a.repeter)
