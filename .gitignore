@@ -8,3 +8,6 @@ runs/
 *.rar
 data/processed/local/images/
 data/processed/local/labels/
+results/figures/indice/
+data/processed/bepli_yolo/
+data/processed/pwbd_yolo/

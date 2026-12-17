@@ -28,7 +28,7 @@ def trouver_dechet(img, x0, y0, x1, y1):
 
 
 # 1. Charger le modèle et la liste des photos
-modele = YOLO(RACINE / "models/best _E.pt  ")
+modele = YOLO(RACINE / "models/best_E.pt  ")
 photos = pd.read_csv(RACINE / "data/photos.csv")
 dossier_images = RACINE / "results/figures/indice"
 dossier_images.mkdir(parents=True, exist_ok=True)

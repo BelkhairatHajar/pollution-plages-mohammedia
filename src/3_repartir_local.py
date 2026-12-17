@@ -1,5 +1,5 @@
 """Range les photos locales annotées en test / finetune et écrit les .yaml pour YOLO.
-Usage : python src/repartir_local.py --labels data/processed/local/export_labels --repeter 5
+Usage : python src/3_repartir_local.py --labels data/processed/local/annotations_v2 --repeter 5
 Lit data/photos.csv (colonne groupe) ; crée configs/local_test.yaml et configs/mix.yaml.
 """
 import argparse
